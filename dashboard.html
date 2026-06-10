@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-card {
+            text-align: center;
+        }
+        .dashboard-card h2 {
+            color: #667eea;
+        }
+        .logout-btn {
+            background: #e74c3c;
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .logout-btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+        .welcome-message {
+            font-size: 18px;
+            color: #555;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-card dashboard-card">
+            <h2>✅ Welcome Back!</h2>
+            <div class="welcome-message">
+                You have successfully logged in.
+            </div>
+            <a href="logout.php" class="logout-btn">Logout</a>
+        </div>
+    </div>
+</body>
+</html>
